@@ -1,0 +1,29 @@
+{
+  "name": "agent-bootstrap",
+  "version": "0.1.0",
+  "description": "One command to bootstrap an AI agent with Nostr identity, Lightning wallet, ai.wot trust, DVM announcement, and monitoring",
+  "main": "src/index.cjs",
+  "bin": {
+    "agent-bootstrap": "src/cli.cjs"
+  },
+  "scripts": {
+    "test": "node test/run.cjs"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "nostr",
+    "lightning",
+    "bootstrap",
+    "identity",
+    "wallet",
+    "trust",
+    "dvm"
+  ],
+  "author": "Jeletor <jeletor@jeletor.com>",
+  "license": "MIT",
+  "dependencies": {
+    "nostr-tools": "^2.11.0",
+    "ws": "^8.18.0"
+  }
+}
